@@ -1,0 +1,39 @@
+Commit 27b8f8bb21f19241b7b68f79af49f35ad61f4edc · target fastfetch · 242 objects
+Extra CMake options -DBUILD_FLASHFETCH=OFF -DBUILD_TESTS=OFF -DENABLE_LTO=OFF
+Benchmark environment: WSL on Windows
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+CPU(s):                                  12
+Model name:                              12th Gen Intel(R) Core(TM) i5-12450H
+Core(s) per socket:                      6
+Socket(s):                               1
+MemTotal:        7951120 kB
+Source filesystem /dev/sdd ext4
+Build filesystem /dev/sdd ext4
+NAME TYPE ROTA MODEL
+sda  disk    1 Virtual Disk
+sdb  disk    1 Virtual Disk
+sdc  disk    1 Virtual Disk
+sdd  disk    1 Virtual Disk
+cmake version 4.2.3
+GNU Make 4.4.1
+cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+TCP workers N=4: 242/242 compiles assigned over TCP
+TCP workers verified with concurrency 4
+Make verified with concurrency 4
+Clean object state. Filesystem caches kept between runs after the untimed warmup.
+jobs	tool	median_s	min_s	max_s	samples_s
+TCP workers N=4: 242/242 compiles assigned over TCP
+TCP workers N=4: 242/242 compiles assigned over TCP
+TCP workers N=4: 242/242 compiles assigned over TCP
+4	TCP workers	25.454	24.035	26.835	26.835, 25.454, 24.035
+4	Make	26.732	24.241	28.035	26.732, 28.035, 24.241
+TCP workers N=2: 242/242 compiles assigned over TCP
+TCP workers N=2: 242/242 compiles assigned over TCP
+TCP workers N=2: 242/242 compiles assigned over TCP
+2	TCP workers	41.740	38.014	41.985	38.014, 41.740, 41.985
+2	Make	37.319	37.014	37.445	37.319, 37.014, 37.445
+TCP workers N=1: 242/242 compiles assigned over TCP
+TCP workers N=1: 242/242 compiles assigned over TCP
+TCP workers N=1: 242/242 compiles assigned over TCP
+1	TCP workers	82.085	81.747	82.147	81.747, 82.085, 82.147
+1	Make	69.362	61.083	74.649	69.362, 61.083, 74.649

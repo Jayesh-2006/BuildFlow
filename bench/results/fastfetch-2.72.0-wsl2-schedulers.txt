@@ -1,0 +1,40 @@
+Commit 27b8f8bb21f19241b7b68f79af49f35ad61f4edc · target fastfetch · 242 objects
+Extra CMake options -DBUILD_FLASHFETCH=OFF -DBUILD_TESTS=OFF -DENABLE_LTO=OFF
+Benchmark environment: WSL on Windows
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+CPU(s):                                  12
+Model name:                              12th Gen Intel(R) Core(TM) i5-12450H
+Core(s) per socket:                      6
+Socket(s):                               1
+MemTotal:        7951116 kB
+Source filesystem /dev/sdd ext4
+Build filesystem /dev/sdd ext4
+NAME TYPE ROTA MODEL
+sda  disk    1 Virtual Disk
+sdb  disk    1 Virtual Disk
+sdc  disk    1 Virtual Disk
+sdd  disk    1 Virtual Disk
+cmake version 4.2.3
+GNU Make 4.4.1
+cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+Separate serial profiling build: 76.250 s (excluded from trials)
+fifo verified at -j4
+critical-path verified at -j4
+Clean object state. Filesystem caches kept between runs after the untimed warmup.
+jobs	tool	median_s	min_s	max_s	samples_s
+Trial 1 at -j4: fifo 27.066 s
+Trial 1 at -j4: critical-path 19.145 s
+Trial 2 at -j4: critical-path 18.944 s
+Trial 2 at -j4: fifo 26.675 s
+Trial 3 at -j4: fifo 27.011 s
+Trial 3 at -j4: critical-path 18.228 s
+4	fifo	27.011	26.675	27.066	27.066, 26.675, 27.011
+4	critical-path	18.944	18.228	19.145	19.145, 18.944, 18.228
+Trial 1 at -j2: fifo 36.329 s
+Trial 1 at -j2: critical-path 30.141 s
+Trial 2 at -j2: critical-path 31.294 s
+Trial 2 at -j2: fifo 35.332 s
+Trial 3 at -j2: fifo 33.527 s
+Trial 3 at -j2: critical-path 28.782 s
+2	fifo	35.332	33.527	36.329	36.329, 35.332, 33.527
+2	critical-path	30.141	28.782	31.294	30.141, 31.294, 28.782

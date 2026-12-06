@@ -1,0 +1,10 @@
+/build/
+*.zip
+
+/docs/
+AGENTS.md
+project.md
+MASTER_TRANSFER_PROMPT.md
+
+.vscode/
+.idea/

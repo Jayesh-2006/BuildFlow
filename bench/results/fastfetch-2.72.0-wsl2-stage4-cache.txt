@@ -1,0 +1,115 @@
+Commit 27b8f8bb21f19241b7b68f79af49f35ad61f4edc · target fastfetch · 242 objects
+Extra CMake options -DBUILD_FLASHFETCH=OFF -DBUILD_TESTS=OFF -DENABLE_LTO=OFF
+Benchmark environment: WSL on Windows
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+CPU(s):                                  12
+Model name:                              12th Gen Intel(R) Core(TM) i5-12450H
+Core(s) per socket:                      6
+Socket(s):                               1
+MemTotal:        7951120 kB
+Source filesystem /dev/sdd ext4
+Build filesystem /dev/sdd ext4
+NAME TYPE ROTA MODEL
+sda  disk    1 Virtual Disk
+sdb  disk    1 Virtual Disk
+sdc  disk    1 Virtual Disk
+sdd  disk    1 Virtual Disk
+cmake version 4.2.3
+GNU Make 4.4.1
+cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+cold -j4: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j4: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j4: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j4: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j4: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j4: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j4 median 29.246 s; samples 29.246, 28.292, 29.860
+warm -j4 median 4.144 s; samples 4.079, 4.144, 4.461
+cold -j2: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j2: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j2: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j2: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j2: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j2: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j2 median 46.240 s; samples 46.240, 45.693, 47.249
+warm -j2 median 7.225 s; samples 7.308, 7.225, 7.186
+cold -j1: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j1: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j1: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j1: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j1: 0 reused, 242 compiled
+  233 first build for this output
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+warm -j1: 233 reused, 9 compiled
+  233 compile inputs match verified object
+  7 cache probe bypassed: preprocessor emitted a pragma outside the reviewed subset
+  1 cache probe bypassed: exit 1
+  1 compiled without publishing: compiler emitted diagnostics
+cold -j1 median 91.309 s; samples 93.087, 91.309, 90.741
+warm -j1 median 17.064 s; samples 17.401, 16.837, 17.064

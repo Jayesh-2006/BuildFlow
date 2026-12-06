@@ -1,0 +1,29 @@
+Commit 27b8f8bb21f19241b7b68f79af49f35ad61f4edc · target fastfetch · 242 objects
+Extra CMake options -DBUILD_FLASHFETCH=OFF -DBUILD_TESTS=OFF -DENABLE_LTO=OFF
+Benchmark environment: WSL on Windows
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+CPU(s):                                  12
+Model name:                              12th Gen Intel(R) Core(TM) i5-12450H
+Core(s) per socket:                      6
+Socket(s):                               1
+MemTotal:        7951116 kB
+Source filesystem /dev/sdd ext4
+Build filesystem /dev/sdd ext4
+NAME TYPE ROTA MODEL
+sda  disk    1 Virtual Disk
+sdb  disk    1 Virtual Disk
+sdc  disk    1 Virtual Disk
+sdd  disk    1 Virtual Disk
+cmake version 4.2.3
+GNU Make 4.4.1
+cc (Ubuntu 15.2.0-16ubuntu1) 15.2.0
+BuildFlow verified at -j4
+Make verified at -j4
+Clean object state. Filesystem caches kept between runs after the untimed warmup.
+jobs	tool	median_s	min_s	max_s	samples_s
+4	BuildFlow	40.658	40.559	40.859	40.658, 40.859, 40.559
+4	Make	44.163	40.810	45.241	45.241, 40.810, 44.163
+2	BuildFlow	53.421	49.438	87.998	87.998, 53.421, 49.438
+2	Make	60.346	54.864	68.159	68.159, 60.346, 54.864
+1	BuildFlow	107.454	90.736	114.321	90.736, 114.321, 107.454
+1	Make	110.685	103.437	113.274	110.685, 103.437, 113.274
